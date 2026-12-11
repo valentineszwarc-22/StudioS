@@ -140,8 +140,8 @@ browser_strings = [
 
 # ---- whose site this is. `live` picks one. ----
 [extra.demo]
-owner  = "a demo of"
-studio = "myBureau"
+owner  = "valentine for"
+studio = "studio s"
 title  = "myBureau — desktop-metaphor site engine"
 
 [extra.real]

@@ -1,5 +1,5 @@
 +++
-title = "myBureau"
+title = "studio s"
 template = "index.html"
 
 [extra]
