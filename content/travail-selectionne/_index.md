@@ -3,6 +3,7 @@ title = "travail sélectionné"
 template = "selection.html"
 
 [extra]
+face = "folder"
 kind = "folder"
 # Not in her brief's nav — DA / graphic design / pellicules /
 # contact. Still on the desk, still has its page.
